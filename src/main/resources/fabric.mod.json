@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "chesscraft",
+  "version": "${version}",
+  "name": "ChessCraft",
+  "description": "Шахматы в Minecraft: боты, задачи, обзор партий chess.com. Неофициальный мод.",
+  "license": "MIT",
+  "icon": "assets/chesscraft/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.chesscraft.ChessCraft"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

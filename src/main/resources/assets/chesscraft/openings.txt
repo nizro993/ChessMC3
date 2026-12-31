@@ -1,0 +1,41 @@
+Дебют королевской пешки|e4
+Дебют ферзевой пешки|d4
+Английское начало|c4 e5 Nc3 Nf6
+Дебют Рети|Nf3 d5 g3 Nf6 Bg2
+Открытый дебют|e4 e5 Nf3 Nc6
+Испанская партия|e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O
+Берлинская защита|e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4
+Итальянская партия|e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6
+Защита двух коней|e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Be7
+Атака Фегателло|e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Na5
+Шотландская партия|e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6
+Русская партия|e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5
+Защита Филидора|e4 e5 Nf3 d6 d4 Nf6 Nc3
+Венская партия|e4 e5 Nc3 Nf6 f4 d5
+Королевский гамбит|e4 e5 f4 exf4 Nf3 g5
+Сицилианская защита|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3
+Сицилианская: Найдорф|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6
+Сицилианская: Дракон|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6
+Сицилианская: Свешников|e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5
+Сицилианская: Тайманов|e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6
+Сицилианская: Алапин|e4 c5 c3 d5 exd5 Qxd5 d4
+Французская защита|e4 e6 d4 d5 Nc3 Bb4 e5 c5
+Французская: продвинутый вариант|e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3
+Защита Каро-Канн|e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5
+Каро-Канн: продвинутый вариант|e4 c6 d4 d5 e5 Bf5
+Скандинавская защита|e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6
+Защита Алехина|e4 Nf6 e5 Nd5 d4 d6
+Защита Пирца|e4 d6 d4 Nf6 Nc3 g6
+Ферзевый гамбит|d4 d5 c4
+Отказанный ферзевый гамбит|d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3
+Принятый ферзевый гамбит|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5
+Славянская защита|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4
+Лондонская система|d4 d5 Bf4 Nf6 e3 c5 c3 Nc6
+Лондонская против фианкетто|d4 Nf6 Bf4 g6 e3 Bg7 Nf3 O-O
+Защита Нимцовича|d4 Nf6 c4 e6 Nc3 Bb4
+Новоиндийская защита|d4 Nf6 c4 e6 Nf3 b6
+Каталонское начало|d4 Nf6 c4 e6 g3 d5 Bg2
+Староиндийская защита|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5
+Защита Грюнфельда|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7
+Защита Бенони|d4 Nf6 c4 c5 d5 e6
+Голландская защита|d4 f5 g3 Nf6 Bg2
